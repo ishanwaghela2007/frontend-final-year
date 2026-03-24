@@ -4,20 +4,27 @@
     "slug": "factory-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/icon/ios/ios-light.png",
     "scheme": "factoryapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": {
+        "light": "./assets/icon/ios/ios-light.png",
+        "dark": "./assets/icon/ios/ios-dark.png",
+        "tinted": "./assets/icon/ios/ios-tinted.png"
+      },
+      "bundleIdentifier": "com.ishan210.factoryapp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/icon/android/adaptive-icon.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ishan210.factoryapp"
     },
     "web": {
       "output": "static",
@@ -29,16 +36,27 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
+          "image": "./assets/splash/splash-icon-light.png",
+          "dark": {
+            "image": "./assets/splash/splash-icon-dark.png",
+            "backgroundColor": "#208AEF"
+          },
           "android": {
-            "image": "./assets/images/splash-icon.png",
             "imageWidth": 76
           }
         }
-      ]
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6ef0f7b5-169c-48a7-b1a0-aed9edfc54f1"
+      }
     }
   }
 }
